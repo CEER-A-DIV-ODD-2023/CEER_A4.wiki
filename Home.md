@@ -1,7 +1,4 @@
 
-![IMG_20231013_133039](https://github.com/CEER-A-DIV-ODD-2023/CEER_A4/assets/146185858/ed510f4c-9a5a-4e51-9de1-e25da68faf49)
-
-![IMG_20231013_101307](https://github.com/CEER-A-DIV-ODD-2023/CEER_A4/assets/146185858/0003c730-a903-44b1-9878-07b4044fd37c)
 # The Engineering Exploration 
 ## Introduction 
 
