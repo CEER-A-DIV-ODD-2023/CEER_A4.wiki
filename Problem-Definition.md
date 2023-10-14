@@ -20,3 +20,6 @@
 |15|what if the machine gets overheated?|the machine should turn off by its self when it gets overheated|  |yes|
 |16|what should be the color of the machine?|the machine should be grey in color|yes|
 |17|should the machine be high in efficiency?|yes the machine should be highly efficient|  |yes|
+
+## Problem definition 1.1
+To design a semi automatic machine which can sort scrap,ie sorting of metals from non metals. The machine should be portable. The size of the machine should not exceed 2cubic feet. And the machine should be made within the range of Rs3000. 
