@@ -3,14 +3,14 @@
 
 |Sl.No|Question|Answer|Objective|Function|Constraints|
 |:-----:|:-----------:|:-----------:|:--------:|:-----------:|:----------:|
-|1|Should the machine be automatic or manual?|The machine should be semi automatic|
+|1|Should the machine be automatic or manual?|The machine should be semi automatic|yes|
 |2|Should the machine be complex to use?|The machine should be user friendly|
 |3|The machine should be easy to move or fixed at a particular place?|The machine should be portable|
 |4|What  should be the size of the machine?|The machine should be 2ft×2ft×2ft|
 |5|What is the budget?|The budget is Rs.3000|
 |6|How much should the machine weight?|The machine should weigh 6kg to 8kg|     
 |7|what is the capacity of the machine?|the capacity of the machine is 4.5kg|
-|8|how should be the maintenance of the machine?|the machine should be low maintenance|
+|8|how should be the maintenance of the machine?|the machine should be low maintenance|yes|
 |9|what kind of material should the machine sort?|the machine should sort metals from non-metals[plastic,fiber,paper..etc]|
 |10|what should be the power consumption?|the machine should consume less power|
 |11|should there be any alert?|there should be an alert when the machine is overloaded|
@@ -18,5 +18,5 @@
 |13|what kind of alerts should the machine have?|the machine should have LED's, sound[beap]|
 |14|how will the machine detect the elements?|the machine will detect the elements by metal detector|
 |15|what if the machine gets overheated?|the machine should turn off by its self when it gets overheated|
-|16|what should be the color of the machine?|the machine should be grey in color|
+|16|what should be the color of the machine?|the machine should be grey in color|yes|
 |17|should the machine be high in efficiency?|yes the machine should be highly efficient| 
