@@ -23,6 +23,46 @@
 
 ## Problem definition 1.1
 To design a semi automatic machine which can sort scrap,ie sorting of metals from non metals. The machine should be portable. The size of the machine should not exceed 2cubic feet. And the machine should be made within the range of Rs3000. 
+
+### Basic survey and Requirements
+|Sl.No|Observations|Requirements|
+|:---:|:-----------:|:-----------:|
+|1|Light weight|The machine should weigh 6kg to 8kg|
+|2|Size of the machine|Size of the machine should be 2cubic feet|
+|3|Cost of the machine|The cost is Rs. 3000|
+
+### Identifying Objectives
+|Sl.no|Objectives|
+|:-----:|:---------:|
+|1|The machine should be semi-automatic|
+|2|Color of the machine|
+|3|Machine should be low maintenance|
+
+### Identifying Constraints
+|Sl.no|Constraints|
+|:-----:|:---------:|
+|1|Cost of the machine|
+|2|Size of the machine|
+|3|Weight of the machine|
+|4|Capacity of the machine|
+
+### Identifying Functions
+|Sl.No|Functions|
+|:----:|:----------:|
+|1|User friendly|
+|2|Portable|
+|3|Sorting of metals from non metals|
+|4|Less power consumption|
+|5|Alert when the machine is overheated|
+|6|High efficiency|
+|7|Machine should turn off by itself when it gets overheated|
+|8|LED's and Sound alert|
+
+### Problem Definable 1.2
+
+
+
+
 ## Function Tree
 ![WhatsApp Image 2023-10-14 at 17 35 49_b2bb5d8c](https://github.com/CEER-A-DIV-ODD-2023/CEER_A4/assets/146185858/564553d2-f337-4bdc-82c2-4a36c8aad78c)
 
