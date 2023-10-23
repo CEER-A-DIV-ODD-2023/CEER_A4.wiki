@@ -1,6 +1,7 @@
 # Need Statment
  Scrap dealer wants a machine to sort different scrap material. 
 
+# Client-Designer Interaction
 |Sl.No|Question|Answer|Objective|Function|Constraints|
 |:-----:|:-----------:|:-----------:|:--------:|:-----------:|:----------:|
 |1|Should the machine be automatic or manual?|The machine should be semi automatic|yes|
@@ -21,8 +22,14 @@
 |16|what should be the color of the machine?|the machine should be grey in color|yes|
 |17|should the machine be high in efficiency?|yes the machine should be highly efficient|  |yes|
 
+
 ## Problem definition 1.1
 To design a semi automatic machine which can sort scrap,ie sorting of metals from non metals. The machine should be portable. The size of the machine should not exceed 2cubic feet. And the machine should be made within the range of Rs3000. 
+
+# Identification of functions
+|Sl.No|Functions from user perspective|Functions from designer perspective|
+|:-----:|:----------------:|:------------:|
+|1|
 
 ### Basic survey and Requirements
 |Sl.No|Observations|Requirements|
